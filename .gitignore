@@ -1,0 +1,6 @@
+node_modules/
+.azurite/
+.vscode/
+local.settings.json
+.env
+.env.*
