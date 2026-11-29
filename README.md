@@ -1,4 +1,4 @@
-# Durable Functions workflows
+# Durable Functions Workflows
 
 A JavaScript Azure Functions app demonstrating function chaining, fan-out/fan-in, and an approval workflow using Durable Task Scheduler.
 
