@@ -175,3 +175,15 @@ Send a POST to `/api/StartChaining` or `/api/StartFanOutFanIn` and use the retur
 This JavaScript Azure Functions project was created while studying Microsoft's Create Serverless Applications material for the Azure Developer Associate Professional Certificate. It demonstrates durable workflow patterns, local testing, and deployment to Azure.
 
 The project adapts Microsoft's [Durable Task Scheduler HelloCities sample](https://github.com/Azure-Samples/Durable-Task-Scheduler/tree/main/samples/durable-functions/javascript/HelloCities). See [LICENSE.md](LICENSE.md).
+
+## Author
+
+Daisy Viruet-Allen (boricua007)
+
+GitHub: https://github.com/boricua007
+
+LinkedIn: https://www.linkedin.com/in/daisyviruetallen/
+
+---
+
+Created: November 2026 | Runtime: Node.js 24 | Platform: Azure Functions Flex Consumption
