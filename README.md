@@ -1,4 +1,4 @@
-# MFAD CreateServlessApp DurableFunctionWorkflows
+# Durable Functions Workflows
 
 ## Azure Functions: JavaScript Durable Workflows
 
